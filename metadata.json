@@ -1,0 +1,5 @@
+{
+  "name": "Neural WEEX Hive Controller",
+  "description": "A cyber-grid trading swarm dashboard that utilizes Gemini AI to execute high-leverage crypto trade decisions across 8 major assets.",
+  "requestFramePermissions": []
+}
